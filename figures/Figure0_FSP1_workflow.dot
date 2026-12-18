@@ -1,29 +1,12 @@
 digraph FSP1 {
- graph [rankdir=TB,bgcolor="white",pad="0.25",nodesep="0.40",ranksep="0.48",splines=polyline,fontname="DejaVu Sans"];
- node [shape=box,style="rounded,filled",fillcolor="#f3f8f2",color="#568849",penwidth=1.5,fontname="DejaVu Sans",fontsize=13,margin="0.18,0.13"];
- edge [color="#5b6f62",penwidth=1.4,arrowsize=0.7];
- ref [label="REFERENCE\nMANE Select CDS + UniProt Q9BRQ8\nTranslate CDS; establish residue numbering",fillcolor="#e1efdd"];
- pop [label="POPULATION VARIANTS\ngnomAD v4.1 exomes, AIFM2 region\nRegional extraction with bcftools",fillcolor="#e1efdd"];
- lit [label="FUNCTIONAL EVIDENCE\nPublished human residue-substitution assays\nDefine primary and stricter residue sets",fillcolor="#e1efdd"];
- {rank=same; ref; pop; lit;}
- qc [label="FILTER AND IDENTIFY MISSENSE SNVs\nPASS; single-base alleles; valid AC/AN\nParse existing VEP transcript annotations"];
- verify [label="VERIFY AND GROUP VARIANTS\nCompare transcript rules; verify amino acids\nCollapse identical amino acid substitutions"];
- callable [label="ASSESS CODON CALLABILITY\ngnomAD all-sites AN at all three bases\nAN 80/90/95%; exclude initiator codon"];
- possible [label="ENUMERATE POSSIBLE SUBSTITUTIONS\nTranslate all single-base CDS changes\nCollapse DNA routes to amino acid types"];
- observed [label="RESTRICT TO ELIGIBLE RESIDUES\nMatch observed substitutions to candidates\nSupporting-SNV AC thresholds: 1 and 2"];
- test [label="COMPARE OBSERVED WITH EXPECTED\nUniform sampling without replacement\n10,000 simulations + lower-tail exact test\nSensitivity to AN, AC and residue set",fillcolor="#dcecd6",penwidth=2.0];
- map [label="VARIANT DISTRIBUTION AND QC\nPlot substitution types along FSP1\nSummarize filtering and verification"];
- structure [label="STRUCTURAL CONTEXT\nMap selected residues to PDB 8WIK chain A\nMeasure minimum heavy-atom ligand distances",fillcolor="#eef3f8",color="#63819a"];
- predict [label="VARIANT EFFECT PREDICTIONS\nMatch cached Ensembl VEP responses\nExtract SIFT and PolyPhen-2 annotations",fillcolor="#eef3f8",color="#63819a"];
- ref -> qc; pop -> qc; qc -> verify;
- ref -> callable; ref -> possible;
- callable -> possible [label="eligible positions",fontsize=10,fontname="DejaVu Sans"];
- verify -> observed; callable -> observed; possible -> observed;
- observed -> test; possible -> test; lit -> test;
- verify -> map; verify -> predict; verify -> structure;
- lit -> structure;
- {rank=same; callable; qc;}
- {rank=same; possible; verify;}
- {rank=same; observed; map;}
- {rank=same; test; structure; predict;}
+ graph [rankdir=TB,bgcolor="white",pad="0.25",ranksep="0.32"];
+ node [shape=box,style="rounded,filled",fillcolor="#f3f8f2",color="#568849",penwidth=1.6,fontname="DejaVu Sans",fontsize=16,width=5.4,height=0.75,margin="0.18,0.12"];
+ edge [color="#568849",penwidth=1.8,arrowsize=0.8];
+ a [label="Select the reference sequence"];
+ b [label="Extract variants and filter for quality"];
+ c [label="Identify missense variants\nand verify amino acid changes"];
+ d [label="Map the distribution of substitutions"];
+ e [label="Assess callability and\npossible missense substitutions"];
+ f [label="Compare observed and expected counts",fillcolor="#dcecd6"];
+ a -> b -> c -> d -> e -> f;
 }

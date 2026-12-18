@@ -4,13 +4,12 @@
 
 ```{figure} figures/Figure0_FSP1_workflow.png
 :name: fig-workflow
-:alt: FSP1 analysis workflow linking reference selection and variant filtering to callability, candidate substitutions, the opportunity test, and supporting structural and prediction analyses.
+:alt: Six-step main workflow: reference selection, variant extraction and quality filtering, missense identification and amino acid verification, substitution distribution, callability and possible substitutions, and observed-versus-expected comparison.
+:width: 560px
 
-Analysis workflow. Reference correspondence and verified population variants feed
-an opportunity-model comparison at eligible residues. Functional residue sets are
-defined independently from published experiments. Structure and computational
-predictions provide complementary interpretation. The diagram summarizes the full
-project; the executable notebook starts from saved regional and cached inputs.
+Main analysis workflow. Detailed tools and parameters are described below.
+The diagram summarizes the project; the executable notebook starts from saved
+regional and cached inputs.
 ```
 
 {download}`Enlarge workflow (SVG) <figures/Figure0_FSP1_workflow.svg>` ·

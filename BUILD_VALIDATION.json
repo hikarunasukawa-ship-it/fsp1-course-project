@@ -8,5 +8,5 @@
   "figure_count": 5,
   "publication": "pending",
   "markdown_cleanup": "Code, execution counts and outputs unchanged in executed notebooks; personal review prompts removed.",
-  "workflow": "Methods overview added; analytical results and code unchanged."
+  "workflow": "Simplified six-step main workflow; no side branches."
 }
