@@ -1,0 +1,10 @@
+Residue	Tested_mutation	Tested_mutation_observed	Possible_distinct_missense_AAs	Observed_distinct_missense_AAs	Observed_distinct_AAs_ACge2	Observed_missense_SNVs	Observed_substitutions	Max_individual_SNV_AF	Min_AN	Eligible_AN90	Function_category	Evidence_summary	Reference	DOI	Evidence_location
+G2	G2A	0	5	2	1	2	G2V;G2W	0.006254712729510839	1368818	1	Membrane targeting	Impaired myristoylation, membrane recruitment and ferroptosis rescue	Bersuker et al., 2019	10.1038/s41586-019-1705-2	Fig. 2d-i
+D41	D41A	0	7	1	0	1	D41N	6.850140838895648e-07	1459612	1	FAD binding and stability	Reduced FAD binding, CoQ1 oxidoreductase activity and cellular stability	Deol et al., 2026	10.1038/s41594-026-01759-x	Fig. 5b,c,h,i
+N49	N49A	0	7	3	1	3	N49H;N49K;N49S	1.2400861997696195e-05	1451456	1	FAD binding and stability	Reduced FAD binding, CoQ1 oxidoreductase activity and cellular stability	Deol et al., 2026	10.1038/s41594-026-01759-x	Fig. 5b,c,h,i
+V82	V82A	0	5	1	0	1	V82I	6.840553537592262e-07	1461854	1	Enzyme kinetics	Increased NADH Km with little change in kcat; partial kinetic effect	Feng et al., 2024	10.1002/mco2.479	Section 2.3; Table 2
+E156	E156A	0	6	0	0	0	None	0.0	1461828	1	Oxidoreductase activity	Impaired CoQ1 reduction and failure to rescue ferroptosis resistance	Bersuker et al., 2019	10.1038/s41586-019-1705-2	Fig. 3b,c; Extended Data Fig. 7g,h
+H174	H174A	0	7	2	2	2	H174L;H174Y	1.3747783169963844e-06	1454780	1	Enzyme kinetics	Increased NADH Km and reduced kcat/Km; not reduced kcat	Feng et al., 2024	10.1002/mco2.479	Section 2.3; Table 2
+D285	D285N	1	7	1	1	1	D285N	1.3681312968242936e-06	1461848	1	FAD binding and stability	Loss of FAD binding, reduced activity and accelerated cellular turnover	Deol et al., 2026	10.1038/s41594-026-01759-x	Fig. 5b-i
+Y296	Y296A	0	6	2	2	2	Y296C;Y296F	1.3681369121970774e-06	1461842	1	Substrate pocket	Reduced oxidoreductase activity in a human FSP1 mutant assay	Feng et al., 2024	10.1002/mco2.479	Fig. 4E,F
+F360	F360A	0	6	0	0	0	None	0.0	1461642	1	Substrate pocket	Reduced oxidoreductase activity in a human FSP1 mutant assay	Feng et al., 2024	10.1002/mco2.479	Fig. 4E,F

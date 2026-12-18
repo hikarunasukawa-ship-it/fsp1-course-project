@@ -1,0 +1,11 @@
+{
+  "hcc_notebook": "notebooks/FSP1_analysis_HCC.ipynb",
+  "code_cells": 16,
+  "validation_checks_passed": 13,
+  "html_build": "passed, warnings treated as errors",
+  "singlehtml_build": "passed, warnings treated as errors",
+  "report_chapters": 7,
+  "figure_count": 4,
+  "publication": "pending",
+  "markdown_cleanup": "Code, execution counts and outputs unchanged in executed notebooks; personal review prompts removed."
+}

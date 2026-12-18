@@ -1,0 +1,10 @@
+Protein_position	Ref_aa	Tested_mutation	Function_category	Evidence_summary	Reference	DOI	Evidence_location	Primary_functional_set	Strict_sensitivity_set	Eligible_AN80	Eligible_AN90	Eligible_AN95
+2	G	G2A	Membrane targeting	Impaired myristoylation, membrane recruitment and ferroptosis rescue	Bersuker et al., 2019	10.1038/s41586-019-1705-2	Fig. 2d-i	1	1	1	1	0
+41	D	D41A	FAD binding and stability	Reduced FAD binding, CoQ1 oxidoreductase activity and cellular stability	Deol et al., 2026	10.1038/s41594-026-01759-x	Fig. 5b,c,h,i	1	1	1	1	1
+49	N	N49A	FAD binding and stability	Reduced FAD binding, CoQ1 oxidoreductase activity and cellular stability	Deol et al., 2026	10.1038/s41594-026-01759-x	Fig. 5b,c,h,i	1	1	1	1	1
+82	V	V82A	Enzyme kinetics	Increased NADH Km with little change in kcat; partial kinetic effect	Feng et al., 2024	10.1002/mco2.479	Section 2.3; Table 2	1	0	1	1	1
+156	E	E156A	Oxidoreductase activity	Impaired CoQ1 reduction and failure to rescue ferroptosis resistance	Bersuker et al., 2019	10.1038/s41586-019-1705-2	Fig. 3b,c; Extended Data Fig. 7g,h	1	1	1	1	1
+174	H	H174A	Enzyme kinetics	Increased NADH Km and reduced kcat/Km; not reduced kcat	Feng et al., 2024	10.1002/mco2.479	Section 2.3; Table 2	1	0	1	1	1
+285	D	D285N	FAD binding and stability	Loss of FAD binding, reduced activity and accelerated cellular turnover	Deol et al., 2026	10.1038/s41594-026-01759-x	Fig. 5b-i	1	1	1	1	1
+296	Y	Y296A	Substrate pocket	Reduced oxidoreductase activity in a human FSP1 mutant assay	Feng et al., 2024	10.1002/mco2.479	Fig. 4E,F	1	1	1	1	1
+360	F	F360A	Substrate pocket	Reduced oxidoreductase activity in a human FSP1 mutant assay	Feng et al., 2024	10.1002/mco2.479	Fig. 4E,F	1	1	1	1	1

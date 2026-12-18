@@ -1,0 +1,14 @@
+file	rows	status
+AIFM2_CDS_genomic_map.tsv	1119	PASS
+AIFM2_missense_verified.tsv	481	PASS
+AIFM2_possible_coding_SNVs.tsv	3357	PASS
+AIFM2_residue_opportunities.tsv	373	PASS
+AIFM2_residue_callability.tsv	373	PASS
+AIFM2_analysis_eligibility.tsv	373	PASS
+AIFM2_opportunity_test.tsv	12	PASS
+Table_functional_residues.tsv	9	PASS
+Table_functional_variants.tsv	12	PASS
+Table_functional_structure.tsv	9	PASS
+AIFM2_missense_predictions.tsv	481	PASS
+Table_functional_variant_predictions.tsv	12	PASS
+AIFM2_transcript_comparison.txt	4	PASS

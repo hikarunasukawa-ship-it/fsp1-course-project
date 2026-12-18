@@ -1,0 +1,13 @@
+CHROM	POS	REF	ALT	Transcript	Protein_position	Ref_aa	Alt_aa	AC	AN	AF	AA_substitution	Annotation_check	Functional_residue	Eligible_AN90	SIFT_prediction	SIFT_score	PolyPhen_prediction	PolyPhen_score
+chr10	70115003	T	A	ENST00000307864	296	Y	F	2	1461842	1.36814e-06	Y296F	matched	1	1	deleterious	0.03	benign	0.176
+chr10	70115003	T	C	ENST00000307864	296	Y	C	2	1461842	1.36814e-06	Y296C	matched	1	1	deleterious	0	benign	0.312
+chr10	70115037	C	T	ENST00000307864	285	D	N	2	1461848	1.36813e-06	D285N	matched	1	1	deleterious	0.01	probably_damaging	0.986
+chr10	70117907	T	A	ENST00000307864	174	H	L	2	1454780	1.37478e-06	H174L	matched	1	1	deleterious	0	possibly_damaging	0.798
+chr10	70117908	G	A	ENST00000307864	174	H	Y	2	1455832	1.37378e-06	H174Y	matched	1	1	deleterious	0	probably_damaging	0.959
+chr10	70123455	C	T	ENST00000307864	82	V	I	1	1461870	6.84055e-07	V82I	matched	1	1	deleterious	0	probably_damaging	0.944
+chr10	70123938	A	C	ENST00000307864	49	N	K	1	1451456	6.88963e-07	N49K	matched	1	1	deleterious	0.01	probably_damaging	0.985
+chr10	70123939	T	C	ENST00000307864	49	N	S	18	1451512	1.24009e-05	N49S	matched	1	1	deleterious	0	possibly_damaging	0.739
+chr10	70123940	T	G	ENST00000307864	49	N	H	1	1451550	6.88919e-07	N49H	matched	1	1	deleterious	0.05	possibly_damaging	0.861
+chr10	70123964	C	T	ENST00000307864	41	D	N	1	1459824	6.85014e-07	D41N	matched	1	1	deleterious	0.02	probably_damaging	0.999
+chr10	70124080	C	A	ENST00000307864	2	G	V	8577	1371286	0.00625471	G2V	matched	1	1	deleterious	0	probably_damaging	0.999
+chr10	70124081	C	A	ENST00000307864	2	G	W	1	1368820	7.30556e-07	G2W	matched	1	1	deleterious	0	probably_damaging	1

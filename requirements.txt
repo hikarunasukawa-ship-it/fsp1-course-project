@@ -1,0 +1,2 @@
+# Intentionally use the documented Sphinx-based Jupyter Book 1 format.
+jupyter-book==1.0.4.post1

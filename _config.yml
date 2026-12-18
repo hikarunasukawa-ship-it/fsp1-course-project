@@ -1,0 +1,24 @@
+title: Human FSP1 Missense Variation
+author: Hikaru Nasukawa
+copyright: "2026"
+only_build_toc_files: true
+execute:
+  execute_notebooks: "off"
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - dollarmath
+    - colon_fence
+html:
+  use_repository_button: false
+  use_issues_button: false
+  use_edit_page_button: false
+  extra_footer: "Bioinformatics for Biologists · Course project report"
+sphinx:
+  config:
+    html_theme_options:
+      show_toc_level: 2
+    html_css_files:
+      - custom.css
+    html_static_path:
+      - _static
