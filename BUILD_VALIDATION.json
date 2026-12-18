@@ -6,7 +6,5 @@
   "singlehtml_build": "passed, warnings treated as errors",
   "report_chapters": 7,
   "figure_count": 5,
-  "publication": "pending",
-  "markdown_cleanup": "Code, execution counts and outputs unchanged in executed notebooks; personal review prompts removed.",
   "workflow": "Simplified six-step main workflow; no side branches."
 }

@@ -17,13 +17,10 @@ This project intentionally pins the legacy Sphinx-based Jupyter Book 1 format;
 Jupyter Book 2 uses a different source/build system.
 
 ## Publication
-Use a dedicated repository, for example `fsp1-course-project`, under the author's
-GitHub account. Upload this folder's **contents** to the repository root, including
-`.github/workflows/deploy.yml`. In repository Settings > Pages choose GitHub Actions.
-Commit/push main (or run the workflow manually), then check the deployment URL.
-The included workflow is prepared from official Jupyter Book deployment guidance,
-and builds the book on pushes to main.
+[Published report](https://hikarunasukawa-ship-it.github.io/fsp1-course-project/)
 
+GitHub Actions builds the book on pushes to main. The workflow diagram can be
+regenerated with Matplotlib by running `python figures/draw_flow.py`.
 
 ## Report and analysis
 Seven required report pages are in `_toc.yml`. The report does not execute or

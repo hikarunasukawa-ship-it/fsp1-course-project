@@ -5,14 +5,15 @@
 Ferroptosis involves excessive oxidation of membrane lipids. FSP1 provides
 protection alongside the GPX4 pathway by supporting the reduction of coenzyme Q,
 which can interrupt lipid radical propagation. Human-cell experiments established
-FSP1 as a ferroptosis resistance factor {ref}`1 <ref-1>`.
+FSP1 as a ferroptosis resistance factor {ref}`[1] <ref-1>`.
 
-Residue-substitution experiments offer more specific information than the gene
-name alone. Published studies have examined membrane targeting, oxidoreductase
-activity, substrate-related sites, and cofactor-dependent stability
-{ref}`1 <ref-1>`, {ref}`2 <ref-2>`, {ref}`3 <ref-3>`.
-Structural work provides coordinates for examining spatial relationships, while
-FAD-binding studies connect cofactor association with activity and stability.
+Experiments in human FSP1 show how substitutions can affect different steps in
+this protective pathway. G2A impaired membrane recruitment, while E156A impaired
+coenzyme Q1 reduction {ref}`[1] <ref-1>`. V82A and H174A altered NADH kinetics,
+and Y296A and F360A reduced oxidoreductase activity {ref}`[2] <ref-2>`.
+D41A, N49A and D285N impaired binding of flavin adenine dinucleotide (FAD)
+and reduced protein stability {ref}`[3] <ref-3>`. These experiments motivated
+the choice of nine sites for comparison with human population data.
 
 ## Study problem and hypothesis
 

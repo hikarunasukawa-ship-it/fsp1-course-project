@@ -5,9 +5,10 @@
 ```{figure} figures/Figure0_FSP1_workflow.png
 :name: fig-workflow
 :alt: Six-step main workflow: reference selection, variant extraction and quality filtering, missense identification and amino acid verification, substitution distribution, callability and possible substitutions, and observed-versus-expected comparison.
-:width: 560px
+:width: 760px
 
-Main analysis workflow. Detailed tools and parameters are described below.
+The final step asks how many substitutions would fall at functional sites if
+each possible missense substitution had the same chance of being observed.
 The diagram summarizes the project; the executable notebook starts from saved
 regional and cached inputs.
 ```
@@ -20,10 +21,10 @@ regional and cached inputs.
 Population variants were obtained from the saved gnomAD v4.1 exome VCF for the
 *AIFM2* region. The gnomAD release provides all-sites allele-number information,
 including positions without observed non-reference variation
-{ref}`4 <ref-4>`. FSP1 was represented by UniProt Q9BRQ8 (373 amino acids)
+{ref}`[4] <ref-4>`. FSP1 was represented by UniProt Q9BRQ8 (373 amino acids)
 and MANE Select transcript ENST00000307864.3 on GRCh38. MANE establishes matched
 representative RefSeq and Ensembl transcript annotations
-{ref}`5 <ref-5>`.
+{ref}`[5] <ref-5>`.
 
 The saved CDS contained 1,122 bases including the terminal stop codon. Its
 translation was compared with Q9BRQ8. The 1,119 protein-coding bases were mapped
@@ -51,8 +52,8 @@ of people; the primary statistic was substitution types rather than frequency.
 
 The primary set comprised G2, D41, N49, V82, E156, H174, D285, Y296, and F360,
 selected from direct human residue-substitution experiments independently of
-population counts {ref}`1 <ref-1>`, {ref}`2 <ref-2>`,
-{ref}`3 <ref-3>`. It was not intended as an exhaustive literature catalogue.
+population counts {ref}`[1] <ref-1>`, {ref}`[2] <ref-2>`,
+{ref}`[3] <ref-3>`. It was not intended as an exhaustive literature catalogue.
 The stricter sensitivity set excluded V82 and H174, whose evidence included
 altered kinetic parameters. Other eligible positions were not assumed to be
 nonfunctional. The complete curated evidence is available as
@@ -105,10 +106,10 @@ SIFT and PolyPhen-2 annotations were originally obtained through Ensembl VEP RES
 and were re-extracted from cached responses. Assembly, genomic allele, transcript,
 position, and amino acid change were verified before accepting the predictions.
 These tools provide predictions rather than experimentally measured functions
-{ref}`7 <ref-7>`.
+{ref}`[7] <ref-7>`.
 
 Experimental coordinates from PDB 8WIK, chain A, were checked against the reference
-sequence {ref}`6 <ref-6>`. Minimum distances were measured between
+sequence {ref}`[6] <ref-6>`. Minimum distances were measured between
 non-hydrogen atoms of selected residues and deposited 6FA or NAD atoms, without
 symmetry expansion. Plot markers represent C-alpha positions, while distance
 measurements use all included heavy atoms. Ligand connections are a visualization

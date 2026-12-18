@@ -20,7 +20,7 @@ changes.
 ## Individual variants and biological interpretation
 
 D285N provides a specific connection between population observation and experimental
-evidence concerning FAD-related function and stability {ref}`3 <ref-3>`.
+evidence concerning FAD-related function and stability {ref}`[3] <ref-3>`.
 However, its observation at AC = 2 neither establishes two carriers nor shows that
 the variant is clinically pathogenic. The analysis has no linked phenotype or
 directly measured ferroptosis response for these observed alleles.
@@ -46,6 +46,8 @@ upstream origin of the historical denominator.
 Reproduction starts from saved regional and cached inputs; the original upstream
 acquisition and literature curation are not rerun.
 
+## Future work
+
 Further analysis could use a sequence-context-aware mutation model, a larger
 independently defined functional set, and separate consideration of allele
 frequency and substitution-specific evidence. D285N and variants with discordant
@@ -66,11 +68,13 @@ positions were sufficiently called. It also illustrated why statistical
 nonsignificance, computational predictions, and experimental function should be
 interpreted separately.
 
-## Conclusions
+## Summary and conclusions
 
-This study verified 481 human FSP1 missense SNVs and integrated population
-variation with selected functional-residue evidence, predictions, and structure.
-The primary and sensitivity analyses did not detect depletion under the
-opportunity model. Individual variants remain informative candidates for
-experimental study, while stronger statements about selection require improved
-modeling and broader evidence.
+Do experimentally supported FSP1 sites carry fewer distinct missense substitutions
+than expected? Among 2,118 possible single-base missense substitution types at
+eligible sites, 56 involved the nine selected residues. Of the 459 observed types,
+12 affected these residues, close to the 12.136 expected under uniform sampling
+(one-sided exact *p* = 0.559). The analysis detected no depletion across the nine
+sites. Individual changes may still impair FSP1 function. Measuring how D285N
+affects ferroptosis protection in human cells could connect this population
+observation to a specific cellular response.

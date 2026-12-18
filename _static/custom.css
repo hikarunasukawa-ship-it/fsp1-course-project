@@ -4,3 +4,5 @@
 .title-card p { margin-bottom: .5rem; }
 table { font-size: .91rem; }
 figcaption { font-size: .9rem; line-height: 1.55; }
+
+.title-card, .title-card h2, .title-card p { color: #173d32; }
