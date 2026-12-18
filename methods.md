@@ -1,5 +1,21 @@
 # Materials and Methods
 
+## Workflow overview
+
+```{figure} figures/Figure0_FSP1_workflow.png
+:name: fig-workflow
+:alt: FSP1 analysis workflow linking reference selection and variant filtering to callability, candidate substitutions, the opportunity test, and supporting structural and prediction analyses.
+
+Analysis workflow. Reference correspondence and verified population variants feed
+an opportunity-model comparison at eligible residues. Functional residue sets are
+defined independently from published experiments. Structure and computational
+predictions provide complementary interpretation. The diagram summarizes the full
+project; the executable notebook starts from saved regional and cached inputs.
+```
+
+{download}`Enlarge workflow (SVG) <figures/Figure0_FSP1_workflow.svg>` ·
+{download}`Download workflow (PDF) <figures/Figure0_FSP1_workflow.pdf>`
+
 ## Data sources and reference correspondence
 
 Population variants were obtained from the saved gnomAD v4.1 exome VCF for the

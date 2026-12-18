@@ -5,7 +5,8 @@
   "html_build": "passed, warnings treated as errors",
   "singlehtml_build": "passed, warnings treated as errors",
   "report_chapters": 7,
-  "figure_count": 4,
+  "figure_count": 5,
   "publication": "pending",
-  "markdown_cleanup": "Code, execution counts and outputs unchanged in executed notebooks; personal review prompts removed."
+  "markdown_cleanup": "Code, execution counts and outputs unchanged in executed notebooks; personal review prompts removed.",
+  "workflow": "Methods overview added; analytical results and code unchanged."
 }
