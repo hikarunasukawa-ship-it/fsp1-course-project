@@ -69,7 +69,7 @@ Let N be the total candidate substitution types, M the candidates at the selecte
 functional positions, and K the observed total. Uniform sampling of K distinct
 candidates without replacement gives the expected functional count:
 
-$$ E = Krac{M}{N}. $$
+$$ E = K\frac{M}{N}. $$
 
 The observed functional count was compared with a hypergeometric null
 distribution using a one-sided lower-tail exact test. Each case also used 10,000
